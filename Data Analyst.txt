@@ -1,0 +1,38 @@
+MYSQL : Amaterasu7!
+
+Excel Learn + Project > powerBI Learn + Project > Portfolio >>> Ngelamar kerja + Keep learning
+
+Data Cleaning MYSQL // layoffs data
+
+# jangan edit di raw data(data mentah) bikin table baru (stagging)
+# hapus duplicate menggunakan window function // row number
+# gunakan CTE agar lebih udah dibaca
+# add kolom di new table untuk menghapus data duplicate
+# standardize the data using a TRIM // TRIM menghapus spasi di depan dan di belakang text
+# update, set industry duplicate biar namanya sama
+# SET country biar namanya sama tidak ada . menggunakan TRIM TRAILING
+# ubah format date text using str_to_date agar di modify jadi date tidak error
+# filling data industry dari data yang ada dari tempat yang sama
+# hapus data total dan percentage yang null // karena kemungkinan ga berguna
+# hapus row number kolom di table staging
+
+Exploratory Data Analysis in MYSQL
+
+# Rolling total laid off by Month
+# ranking 5 company total laid off terbanyak setiap tahun nya with CTE
+
+Conditional Formatting Excel
+
+# Highlight Cell (Duplicate & Text that contains)
+# New rule using a formula
+
+Full Project in Excel
+
+# remove duplicates
+# Fixed confuse data with replace
+# Bracket Age
+# Nested If
+
+Bins and Lists in powerBI
+
+# buat Group contoh nya aya if else excel // grouping by bins (age 10,20,30,40)
